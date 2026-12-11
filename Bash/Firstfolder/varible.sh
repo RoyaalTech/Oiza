@@ -1,0 +1,7 @@
+#!/bin/bash
+FIRST_NAME=ESTHER
+LAST_NAME=SERIKI
+
+echo hello$FRIST_NAME 
+
+`
